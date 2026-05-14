@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local AI-assistant state (Claude Code per-developer settings, transcripts)
+.claude/
+
+# Local environments
+.env
+.env.local
